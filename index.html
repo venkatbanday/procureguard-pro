@@ -3,87 +3,155 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ProcureGuard Pro — Strategic Procurement, Vendor RFQ & Spend Control | Venkateswara Rao Banday (VB)</title>
+<title>ProcureGuard Pro — Strategic Procurement, Vendor RFQ &amp; Spend Control | Venkateswara Rao Banday (VB)</title>
 <meta name="description" content="Enterprise procurement, competitive freight bidding, TCO & vendor SLA governance suite with live SVG telemetry, TCO calculator & educational training hub by Venkateswara Rao Banday.">
-<meta property="og:title" content="ProcureGuard Pro — Strategic Procurement, Vendor RFQ & Spend Control">
+<meta name="author" content="Venkateswara Rao Banday">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ProcureGuard Pro — Strategic Procurement, Vendor RFQ &amp; Spend Control">
 <meta property="og:description" content="Enterprise procurement, competitive freight bidding, TCO & vendor SLA governance suite with live SVG telemetry, TCO calculator & educational training hub by Venkateswara Rao Banday.">
-<meta property="og:image" content="assets/banner.png">
+<meta property="og:image" content="https://venkatbanday.github.io/procureguard-pro/assets/banner.png">
+<meta property="og:url" content="https://venkatbanday.github.io/procureguard-pro/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://venkatbanday.github.io/procureguard-pro/assets/banner.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f0b949'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='800' font-size='26' text-anchor='middle' fill='%23071326'%3EPG%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ProcureGuard Pro","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Enterprise procurement, competitive freight bidding, TCO & vendor SLA governance suite with live SVG telemetry, TCO calculator & educational training hub by Venkateswara Rao Banday.","url":"https://venkatbanday.github.io/procureguard-pro/","author":{"@type":"Person","name":"Venkateswara Rao Banday"},"offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"}}</script>
 <style>
-:root{--bg:#061122;--bg2:#0a1b36;--c1:#102749;--c2:#0b1e3b;--line:#2b4c78;--ink:#f8fafc;--mute:#cbd5e1;--gold:#f0b949;--gold2:#fde08d;--acc:#34d399;--em:#34d399;--cyan:#38bdf8;--red:#f87171}
+:root{--bg:#061122;--bg2:#0a1b36;--c1:#102749;--c2:#0b1e3b;--line:#2b4c78;--ink:#f8fafc;--mute:#cbd5e1;--gold:#f0b949;--gold2:#fde08d;--acc:#34d399;--acc2:#f0b949;--em:#34d399;--cyan:#38bdf8;--red:#f87171;--amber:#fbbf24}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "Plus Jakarta Sans",system-ui,sans-serif}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "Plus Jakarta Sans",system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:var(--cyan)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:#071326;padding:8px 14px;z-index:99;font-weight:800}
+.skip:focus{left:8px;top:8px}
 .wrap{max-width:1240px;margin:0 auto;padding:0 22px}
 .topbar{position:sticky;top:0;z-index:40;background:rgba(6,17,34,.96);backdrop-filter:blur(12px);border-bottom:1px solid #1e3a5f}
 .top-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 22px;max-width:1280px;margin:0 auto;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:800}
-.bmark{display:grid;place-items:center;width:36px;height:36px;border-radius:9px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#071326;font-weight:800}
+.bmark{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#071326;font-weight:800}
 .nav-btns{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.btn{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:9px;font:700 13px "Plus Jakarta Sans";text-decoration:none;border:1px solid transparent;cursor:pointer;transition:.18s}
+.btn{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:9px;font:700 13px "Plus Jakarta Sans",sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:.18s}
 .btn:hover{transform:translateY(-1px)}
 .btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#071326}
 .btn-acc{background:var(--acc);color:#071326}
 .btn-out{background:rgba(255,255,255,.05);border-color:#4b72a3;color:#fff}
 .btn-out:hover{border-color:var(--gold);color:var(--gold)}
+.btn-sm{padding:5px 10px;font-size:12px;border-radius:7px}
 .curr-pill{display:inline-flex;background:#0f2749;border:1px solid #3b608f;border-radius:999px;padding:3px}
-.cbtn{border:0;background:transparent;color:#cbd5e1;font:800 11px "Plus Jakarta Sans";padding:4px 10px;border-radius:999px;cursor:pointer}
+.cbtn{border:0;background:transparent;color:#cbd5e1;font:800 11px "Plus Jakarta Sans",system-ui,sans-serif;padding:4px 10px;border-radius:999px;cursor:pointer}
 .cbtn[aria-pressed="true"]{background:var(--gold);color:#071326}
-
-.hero{padding:34px 0 28px;background:radial-gradient(850px 380px at 85% 0,rgba(56,189,248,.14),transparent 60%),linear-gradient(135deg,#081730,#0f284c);border-bottom:2px solid var(--gold)}
-.badge{display:inline-block;padding:5px 12px;border-radius:999px;background:rgba(240,185,73,.14);border:1px solid var(--gold);color:var(--gold2);font:800 11px "Plus Jakarta Sans";letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
-h1{margin:0 0 10px;font-size:clamp(25px,3.3vw,40px);line-height:1.15}
-.lead{color:var(--mute);max-width:880px;font-size:15.5px;margin:0 0 18px}
-.resource-bar{display:flex;gap:10px;flex-wrap:wrap;padding:14px;border-radius:14px;background:rgba(5,15,30,.75);border:1px solid #2b4c78;align-items:center}
-.resource-bar span{font:800 12px "Plus Jakarta Sans";color:var(--gold);text-transform:uppercase;letter-spacing:.08em;margin-right:4px}
-
+.hero{padding:30px 0 24px;background:radial-gradient(850px 380px at 85% 0,color-mix(in srgb,var(--acc) 22%,transparent),transparent 60%),linear-gradient(135deg,#081730,#0f284c);border-bottom:2px solid var(--gold)}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:26px;align-items:center}
+.banner{width:100%;border-radius:16px;border:1px solid #3b608f;box-shadow:0 18px 50px rgba(0,0,0,.45);display:block}
+.badge{display:inline-block;padding:5px 12px;border-radius:999px;background:rgba(240,185,73,.14);border:1px solid var(--gold);color:var(--gold2);font:800 11px "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+h1{margin:0 0 10px;font-size:clamp(24px,3vw,38px);line-height:1.15}
+h2{margin:0 0 6px;font-size:22px}
+h3{margin:0 0 8px;font-size:18px}
+.lead{color:var(--mute);font-size:15px;margin:0 0 16px}
+.muted{color:var(--mute)}
+.resource-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .kgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:22px 0}
 .kcard{background:linear-gradient(155deg,var(--c1),var(--c2));border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
 .kcard strong{display:block;font-size:28px;color:var(--acc);line-height:1.1}
 .kcard span{display:block;margin-top:6px;font-size:12px;color:var(--mute);font-weight:700;text-transform:uppercase}
-
-.tabs{display:flex;gap:8px;margin:22px 0 16px;flex-wrap:wrap}
-.tab{padding:10px 16px;border-radius:999px;border:1px solid #3f6392;background:transparent;color:#e2e8f0;font:700 13px "Plus Jakarta Sans";cursor:pointer}
+.tabs{display:flex;gap:8px;margin:20px 0 16px;flex-wrap:wrap}
+.tab{padding:10px 16px;border-radius:999px;border:1px solid #3f6392;background:transparent;color:#e2e8f0;font:700 13px "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer}
+.tab:hover{border-color:var(--gold)}
 .tab[aria-selected="true"]{background:var(--gold);border-color:var(--gold);color:#071326}
 .panel{display:none}.panel.active{display:block}
-
 .card{background:linear-gradient(150deg,var(--c1),var(--c2));border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:20px}
-.fgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-.fcard,.vcard{background:rgba(6,17,34,.65);border:1px solid #335580;border-radius:12px;padding:18px}
-.ftag,.vtag{color:var(--acc);font:800 11px "Plus Jakarta Sans";text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px}
-.fcard h4,.vcard h4{margin:0 0 8px;font-size:16.5px;color:#fff}
-.fcard p,.vcard p{margin:0 0 12px;color:var(--mute);font-size:14px}
-
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.fcard{background:rgba(6,17,34,.65);border:1px solid #335580;border-radius:12px;padding:18px}
+.ftag{color:var(--acc);font:800 11px "Plus Jakarta Sans",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+.fcard h4{margin:0 0 8px;font-size:16px;color:#fff}
+.fcard p{margin:0 0 10px;color:var(--mute);font-size:14px}
+.stat{background:rgba(6,17,34,.65);border:1px solid #335580;border-radius:12px;padding:14px}
+.stat small{display:block;color:var(--mute);font-weight:700;font-size:11px;text-transform:uppercase}
+.stat b{font-size:22px;color:var(--gold2)}
 .form-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:14px}
-label{display:block;font:700 11.5px "Plus Jakarta Sans";text-transform:uppercase;color:#93c5fd}
-input,select{width:100%;margin-top:5px;padding:9px 11px;border-radius:8px;border:1px solid #3f6392;background:#08172e;color:#fff;font:14px "Plus Jakarta Sans"}
-.toolbar{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin:14px 0}
-.search-box{max-width:340px;width:100%;margin:0}
+label{display:block;font:700 11.5px "Plus Jakarta Sans",system-ui,sans-serif;text-transform:uppercase;color:#93c5fd}
+input,select,textarea{width:100%;margin-top:5px;padding:9px 11px;border-radius:8px;border:1px solid #3f6392;background:#08172e;color:#fff;font:14px "Plus Jakarta Sans",system-ui,sans-serif}
+input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:var(--gold)}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;margin:14px 0}
+.toolbar .fl{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+.toolbar input,.toolbar select{margin:0;width:auto;min-width:150px}
+.table-wrap{overflow-x:auto}
 table{width:100%;border-collapse:collapse;margin-top:8px;font-size:13.5px}
-th,td{padding:11px 12px;border-bottom:1px solid #24426b;text-align:left}
-th{background:#08172e;color:var(--gold2);font-weight:800;font-size:12px;text-transform:uppercase}
+th,td{padding:10px 12px;border-bottom:1px solid #24426b;text-align:left;vertical-align:middle}
+th{background:#08172e;color:var(--gold2);font-weight:800;font-size:12px;text-transform:uppercase;white-space:nowrap}
 tr:hover td{background:rgba(255,255,255,.03)}
-.pill{padding:3px 9px;border-radius:999px;font-size:11.5px;font-weight:800}
-.pill-ok{background:rgba(52,211,153,.16);color:#34d399;border:1px solid rgba(52,211,153,.4)}
-.pill-warn{background:rgba(240,185,73,.16);color:#fde08d;border:1px solid rgba(240,185,73,.4)}
-.del-btn{background:rgba(248,113,113,.15);border:1px solid rgba(248,113,113,.4);color:#fca5a5;border-radius:6px;padding:4px 9px;font:700 11.5px "Plus Jakarta Sans";cursor:pointer}
-
-.chk-row{display:flex;align-items:flex-start;gap:10px;padding:11px 14px;border-radius:10px;background:rgba(6,17,34,.55);border:1px solid #2b4c78;margin-bottom:9px;text-transform:none;font:400 14px "Plus Jakarta Sans";color:#e2e8f0;cursor:pointer}
-.chk-row input{width:18px;height:18px;margin-top:2px;accent-color:var(--gold)}
+.pill{padding:3px 9px;border-radius:999px;font-size:11.5px;font-weight:800;border:1px solid;cursor:pointer;background:none;font-family:inherit;white-space:nowrap}
+.pill-ok{background:rgba(52,211,153,.16);color:#34d399;border-color:rgba(52,211,153,.4)}
+.pill-warn{background:rgba(240,185,73,.16);color:#fde08d;border-color:rgba(240,185,73,.4)}
+.pill-bad{background:rgba(248,113,113,.16);color:#fca5a5;border-color:rgba(248,113,113,.4)}
+.pri-High{color:#fca5a5}.pri-Medium{color:#fde08d}.pri-Low{color:#86efac}
+.del-btn{background:rgba(248,113,113,.15);border:1px solid rgba(248,113,113,.4);color:#fca5a5;border-radius:6px;padding:4px 9px;font:700 11.5px "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer}
+.edit-btn{background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.4);color:#7dd3fc;border-radius:6px;padding:4px 9px;font:700 11.5px "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer;margin-right:4px}
+.overdue{color:#fca5a5;font-weight:800}
+.chk-row{display:flex;align-items:flex-start;gap:10px;padding:11px 14px;border-radius:10px;background:rgba(6,17,34,.55);border:1px solid #2b4c78;margin-bottom:9px;text-transform:none;font:400 14px "Plus Jakarta Sans",system-ui,sans-serif;color:#e2e8f0;cursor:pointer}
+.chk-row input{margin-top:2px}
+.chk-row .ev{margin-top:6px;padding:6px 9px;font-size:12.5px}
 .pbar{height:12px;background:#08172e;border-radius:999px;overflow:hidden;border:1px solid #335580;margin:10px 0 16px}
 .pfill{height:100%;background:linear-gradient(90deg,var(--gold),var(--em));width:0%;transition:.3s}
-
 .chart-wrap{background:#07152b;border:1px solid #2b4c78;border-radius:12px;padding:16px;margin-top:14px}
+.chart-title{font-size:12px;color:#93c5fd;text-transform:uppercase;letter-spacing:.06em;font-weight:800;margin-bottom:8px}
+.heat{display:grid;grid-template-columns:34px repeat(5,1fr);gap:4px;max-width:560px}
+.hc{min-height:58px;border-radius:8px;display:flex;flex-wrap:wrap;gap:3px;align-items:center;justify-content:center;padding:3px;font-size:10.5px;font-weight:800;color:#071326}
+.hc.g{background:#34d399}.hc.y{background:#fbbf24}.hc.r{background:#f87171}
+.hax{display:grid;place-items:center;font-size:11px;color:var(--mute);font-weight:800}
+.rk{background:#071326;color:#fff;border-radius:5px;padding:1px 5px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.step{background:rgba(6,17,34,.65);border:1px solid #335580;border-radius:12px;padding:16px;text-align:left;color:var(--ink);cursor:pointer;font-family:inherit}
+.step[aria-pressed="true"]{border-color:var(--em);background:rgba(52,211,153,.1)}
+.step .n{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--acc);color:#071326;font-weight:800;margin-bottom:8px}
+.step[aria-pressed="true"] .n{background:var(--em)}
+.step h4{margin:0 0 6px;font-size:15px}
+.step p{margin:0;color:var(--mute);font-size:13px}
+.road{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.road .fcard label{text-transform:none;font:400 13.5px "Plus Jakarta Sans",system-ui,sans-serif;color:#e2e8f0;display:flex;gap:9px;align-items:flex-start;margin-bottom:8px;cursor:pointer}
+.vcard{display:flex;flex-direction:column}
+.vthumb{aspect-ratio:16/9;border-radius:10px;margin-bottom:12px;display:grid;place-items:center;background:linear-gradient(135deg,#0f284c,#102749 55%,color-mix(in srgb,var(--acc) 35%,#102749));border:1px solid #335580;position:relative;overflow:hidden}
+.play{width:54px;height:54px;border-radius:50%;background:rgba(240,185,73,.95);display:grid;place-items:center;color:#071326;font-size:20px;padding-left:4px}
+.vthumb span{position:absolute;left:10px;bottom:8px;font-size:11px;font-weight:800;color:var(--gold2);text-transform:uppercase}
+.vcard .btn{margin-top:auto;align-self:flex-start}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.chip{padding:6px 13px;border-radius:999px;border:1px solid #3f6392;background:transparent;color:#e2e8f0;font:700 12px "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--acc);color:#071326;border-color:var(--acc)}
+.path{counter-reset:p;list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.path li{counter-increment:p;display:flex;gap:12px;align-items:flex-start;background:rgba(6,17,34,.55);border:1px solid #2b4c78;border-radius:10px;padding:12px 14px}
+.path li::before{content:counter(p);flex:none;width:26px;height:26px;border-radius:50%;background:var(--gold);color:#071326;font-weight:800;display:grid;place-items:center}
+.quiz-q{margin-bottom:18px}
+.quiz-q h4{margin:0 0 8px}
+.opt{display:block;width:100%;text-align:left;margin-bottom:7px;padding:10px 12px;border-radius:9px;border:1px solid #3f6392;background:#08172e;color:#fff;font:14px "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--gold)}
+.opt.right{border-color:var(--em);background:rgba(52,211,153,.14)}
+.opt.wrong{border-color:var(--red);background:rgba(248,113,113,.14)}
+.why{font-size:13px;color:var(--mute);margin:4px 0 0}
+details{background:rgba(6,17,34,.55);border:1px solid #2b4c78;border-radius:10px;padding:11px 14px;margin-bottom:9px}
+summary{cursor:pointer;font-weight:700}
+.gl dt{font-weight:800;color:var(--gold2)}.gl dd{margin:0 0 10px;color:var(--mute)}
+.insight{border:1px solid color-mix(in srgb,var(--acc) 60%,transparent);background:color-mix(in srgb,var(--acc) 10%,transparent);border-radius:12px;padding:12px 16px;margin-bottom:16px}
+.list-clean{list-style:none;margin:0;padding:0}
+.list-clean li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #24426b;font-size:13.5px}
+.disclaimer{font-size:12.5px;color:#94a3b8;margin-top:10px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(30px);background:var(--gold);color:#071326;padding:10px 18px;border-radius:10px;font-weight:800;opacity:0;pointer-events:none;transition:.25s;z-index:80}
+.toast.show{opacity:1;transform:translateX(-50%)}
 .footer{background:#050e1d;border-top:1px solid #1e3a5f;padding:28px 0;margin-top:40px;color:#cbd5e1;font-size:13.5px}
-@media(max-width:900px){.kgrid,.fgrid,.form-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){.kgrid,.fgrid,.form-grid{grid-template-columns:1fr}}
-@media print{.topbar,.resource-bar,.tabs,.no-print{display:none!important}body{background:#fff;color:#000}.card,.kcard{border:1px solid #ccc;background:#fff;color:#000}}
+@media(max-width:980px){.hero-grid{grid-template-columns:1fr}.kgrid,.grid4,.form-grid,.steps{grid-template-columns:1fr 1fr}.grid3,.road{grid-template-columns:1fr}}
+@media(max-width:640px){.kgrid,.grid2,.grid4,.form-grid,.steps{grid-template-columns:1fr}.top-in{padding:10px 14px}.wrap{padding:0 14px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.topbar,.resource-bar,.tabs,.no-print,.hero .banner{display:none!important}body{background:#fff;color:#000}.panel{display:block!important}.card,.kcard,.fcard,.stat{border:1px solid #ccc;background:#fff;color:#000}h1,h2,h3,h4,.muted,.fcard p,td,th{color:#000!important}.chart-wrap{background:#fff}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
 <header class="topbar">
  <div class="top-in">
-  <a class="brand" href="https://venkatbanday.github.io/venkateswararao-banday-portfolio/"><span class="bmark">VB</span><span>ProcureGuard Pro</span></a>
+  <a class="brand" href="https://venkatbanday.github.io/venkateswararao-banday-portfolio/"><span class="bmark">PG</span><span>ProcureGuard Pro</span></a>
   <div class="nav-btns">
    <div class="curr-pill" role="group" aria-label="Currency toggle">
     <button class="cbtn" type="button" data-c="GBP" aria-pressed="true">£ GBP</button>
@@ -91,154 +159,146 @@ tr:hover td{background:rgba(255,255,255,.03)}
    </div>
    <button class="btn btn-out no-print" type="button" onclick="exportCSV()">Export CSV</button>
    <button class="btn btn-out no-print" type="button" onclick="exportJSON()">Export JSON</button>
-   <button class="btn btn-out no-print" type="button" onclick="window.print()">Print Audit Report</button>
+   <button class="btn btn-out no-print" type="button" onclick="window.print()">Print Report</button>
    <a class="btn btn-gold" href="https://venkatbanday.github.io/venkateswararao-banday-portfolio/">Main Portfolio ↗</a>
   </div>
  </div>
 </header>
 
 <section class="hero">
- <div class="wrap">
-  <span class="badge">Strategic Procurement & Commercial</span>
-  <h1>ProcureGuard Pro — Strategic Procurement, Vendor RFQ & Spend Control</h1>
-  <p class="lead">Competitive Freight & Supplier Bidding, Total Cost of Ownership (TCO) & Contract SLA Governance — Engineered by <strong>Venkateswara Rao Banday (VB)</strong> (PMP, PRINCE2 7 Practitioner, PSM II, Lean Six Sigma GB, ITIL 4) with live financial calculators, SVG telemetry, governance audit checklists, downloadable PPTX/PDF playbooks and curated educational training resources.</p>
-  <div class="resource-bar no-print">
-   <span>Executive &amp; Learning Suite:</span>
-   <a class="btn btn-acc" href="docs/procureguard-pro-executive-deck.pptx" download>Download Executive Deck (.PPTX)</a>
-   <a class="btn btn-out" href="docs/procureguard-pro-playbook-sop.pdf" target="_blank" rel="noopener">Open SOP &amp; Playbook (.PDF)</a>
-   <button class="btn btn-out" type="button" onclick="switchTabByIndex(3)">▶ Educational Videos &amp; Guides</button>
-   <a class="btn btn-out" href="assets/banner.png" target="_blank" rel="noopener">View Social Banner</a>
+ <div class="wrap hero-grid">
+  <div>
+   <span class="badge">Strategic Procurement &amp; Commercial</span>
+   <h1>ProcureGuard Pro — Strategic Procurement, Vendor RFQ &amp; Spend Control</h1>
+   <p class="lead">Competitive Freight &amp; Supplier Bidding, Total Cost of Ownership (TCO) &amp; Contract SLA Governance — engineered by <strong>Venkateswara Rao Banday (VB)</strong> (PMP · PRINCE2 7 Practitioner · PSM II · Lean Six Sigma Green Belt · ITIL 4). Live dashboards, risk heat map, ROI modeller, governance audit, SOP roadmap, quiz and a curated learning hub, with downloadable PPTX and PDF playbooks.</p>
+   <div class="resource-bar no-print">
+    <a class="btn btn-acc" href="docs/procureguard-pro-executive-deck.pptx" download>⬇ Executive Deck (.PPTX)</a>
+    <a class="btn btn-out" href="docs/procureguard-pro-playbook-sop.pdf" target="_blank" rel="noopener">📄 Playbook (.PDF)</a>
+    <a class="btn btn-out" href="#learn" onclick="go('learn')">▶ Video Guides</a>
+    <a class="btn btn-out" href="https://github.com/venkatbanday/procureguard-pro" target="_blank" rel="noopener">GitHub ↗</a>
+   </div>
   </div>
+  <img class="banner" src="assets/banner.png" alt="ProcureGuard Pro dashboard banner" width="1280" height="640">
  </div>
 </section>
 
-<main class="wrap">
- <div class="kgrid"><div class="kcard"><strong>-18%</strong><span>Freight Spend Reduction</span></div><div class="kcard"><strong>-33%</strong><span>CHA Clearance Rate Cut</span></div><div class="kcard"><strong>-12%</strong><span>Energy/Fuel Unit Cost</span></div><div class="kcard"><strong>£1.7M+</strong><span>Annual Spend Governed</span></div></div>
+<main class="wrap" id="main">
+ <div class="kgrid" id="kgrid"></div>
+ <div class="tabs no-print" role="tablist" id="tabs"></div>
 
- <div class="tabs no-print" role="tablist">
-  <button class="tab" id="t0" role="tab" aria-selected="true" onclick="switchTab(0,this)">1. Live Register &amp; SVG Telemetry</button>
-  <button class="tab" id="t1" role="tab" aria-selected="false" onclick="switchTab(1,this)">2. Domain Calculator &amp; What-If Modeller</button>
-  <button class="tab" id="t2" role="tab" aria-selected="false" onclick="switchTab(2,this)">3. Governance Readiness Audit</button>
-  <button class="tab" id="t3" role="tab" aria-selected="false" onclick="switchTab(3,this)">4. Educational Video &amp; PDF/PPT Library</button>
+ <!-- DASHBOARD -->
+ <div class="panel" id="p-dash" role="tabpanel">
+  <div class="insight" id="insight"></div>
+  <div class="grid4" id="liveStats" style="margin-bottom:16px"></div>
+  <div class="grid2">
+   <div class="card"><div class="chart-title">Allocation by record (live)</div><svg id="barChart" viewBox="0 0 800 220" style="width:100%;height:auto" role="img" aria-label="Bar chart of record values"></svg></div>
+   <div class="card"><div class="chart-title">Status mix &amp; audit readiness</div>
+    <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap"><svg id="donut" viewBox="0 0 200 200" style="width:190px;height:190px" role="img" aria-label="Status donut chart"></svg><div id="donutLegend" style="flex:1;min-width:180px"></div></div>
+    <div style="margin-top:14px"><div class="muted" style="font-size:12px;font-weight:800;text-transform:uppercase">Governance readiness</div><div class="pbar"><div class="pfill" id="dashFill"></div></div><span id="dashAudit" class="muted"></span></div>
+   </div>
+  </div>
+  <div class="grid2">
+   <div class="card"><h3>Top risks</h3><ul class="list-clean" id="topRisks"></ul><button class="btn btn-out btn-sm no-print" onclick="go('risk')">Open risk heat map</button></div>
+   <div class="card"><h3>Upcoming due dates</h3><ul class="list-clean" id="dueList"></ul><button class="btn btn-out btn-sm no-print" onclick="go('reg')">Open register</button></div>
+  </div>
+  <div class="card"><h3>Platform capabilities</h3><div class="grid3" id="modules"></div></div>
  </div>
 
- <!-- TAB 1: LIVE REGISTER + SEARCH/FILTER + SVG CHART -->
- <div class="panel active" id="p0">
+ <!-- REGISTER -->
+ <div class="panel" id="p-reg" role="tabpanel">
   <div class="card">
-   <h3 style="margin-top:0">Live Executive Control Register &amp; Visual Telemetry</h3>
+   <h3>Live executive control register</h3>
    <form id="recForm" class="no-print">
+    <input type="hidden" id="editIdx" value="-1">
     <div class="form-grid">
-     <label>RFQ / Contract ID<input name="c0" required placeholder="e.g. REF-2026-09"></label>
-     <label>Vendor & Category<input name="c1" required placeholder="Description / Workstream"></label>
-     <label>Annual Value (£)<input name="c2" type="number" step="any" required placeholder="Amount in GBP"></label>
-     <label>Governance Status<select name="c3"><option value="Approved / Compliant">Approved / Compliant</option><option value="In Review / Action">In Review / Action</option></select></label>
+     <label>RFQ / Contract ID<input name="rid" required placeholder="e.g. RFQ-2027-01"></label>
+     <label>Vendor &amp; Category<input name="rname" required placeholder="Vendor and category"></label>
+     <label>Annual Value (£)<input name="val" type="number" step="any" min="0" required placeholder="Amount in GBP"></label>
+     <label>Governance Status<select name="status"></select></label>
+     <label>Owner<input name="owner" placeholder="Accountable owner"></label>
+     <label>Due date<input name="due" type="date"></label>
+     <label>Priority<select name="pri"><option>High</option><option selected>Medium</option><option>Low</option></select></label>
+     <div style="display:flex;align-items:flex-end;gap:8px;flex-wrap:wrap"><button class="btn btn-gold" id="saveBtn" type="submit">+ Add record</button><button class="btn btn-out" type="button" id="cancelEdit" hidden>Cancel</button></div>
     </div>
-    <button class="btn btn-gold" type="submit">+ Add Governance Record</button>
-    <button class="btn btn-out" type="button" onclick="resetDemo()">Reset Sample Data</button>
    </form>
-
    <div class="toolbar no-print">
-    <input class="search-box" id="searchBox" type="search" placeholder="Filter records by ID, name or status..." oninput="render()">
-    <div style="font-size:13px;color:var(--gold2);font-weight:700" id="totalBanner">Total Portfolio Value: £0</div>
-   </div>
-
-   <div style="overflow-x:auto">
-    <table id="dataTable">
-     <thead><tr><th>RFQ / Contract ID</th><th>Vendor & Category</th><th>Annual Value (£)</th><th>Governance Status</th><th>Action</th></tr></thead>
-     <tbody id="tbody"></tbody>
-    </table>
-   </div>
-
-   <div class="chart-wrap">
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
-     <strong style="font-size:13px;color:#93c5fd;text-transform:uppercase;letter-spacing:.06em">Live Visual Allocation Breakdown (Auto-Updates on Add/Delete)</strong>
-     <span style="font-size:12px;color:var(--mute)">Hover bars for exact figures</span>
+    <div class="fl">
+     <label>Search<input id="q" type="search" placeholder="ID, name, owner…" aria-label="Search records"></label>
+     <label>Status<select id="fStatus"></select></label>
+     <label>Priority<select id="fPri"><option value="">All</option><option>High</option><option>Medium</option><option>Low</option></select></label>
+     <label>Sort<select id="sortBy"><option value="">Newest first</option><option value="val-d">Value high → low</option><option value="val-a">Value low → high</option><option value="due">Due date</option><option value="id">ID A → Z</option></select></label>
     </div>
-    <svg id="svgChart" viewBox="0 0 800 180" style="width:100%;height:auto;display:block"></svg>
+    <div class="fl">
+     <label class="btn btn-out btn-sm" style="margin:0;text-transform:none">Import CSV<input type="file" id="csvIn" accept=".csv,text/csv" hidden></label>
+     <button class="btn btn-out btn-sm" type="button" onclick="resetDemo()">Reset sample data</button>
+    </div>
+   </div>
+   <div id="totalBanner" style="font-weight:800;color:var(--gold2);margin-bottom:6px"></div>
+   <div class="table-wrap"><table><thead><tr><th>RFQ / Contract ID</th><th>Vendor &amp; Category</th><th>Annual Value</th><th>Governance Status</th><th>Owner</th><th>Due</th><th>Priority</th><th class="no-print">Action</th></tr></thead><tbody id="tbody"></tbody></table></div>
+   <p class="disclaimer">Tip: click a status pill to cycle it. Data is stored only in this browser (localStorage). CSV import columns: ID, Name, Value (GBP), Status, Owner, Due (YYYY-MM-DD), Priority. Sample data is illustrative.</p>
+  </div>
+ </div>
+
+ <!-- CALCULATOR -->
+ <div class="panel" id="p-calc" role="tabpanel">
+  <div class="card">
+   <h3>Total Cost of Ownership (TCO) &amp; Competitive Freight Bidding Simulator</h3>
+   <p class="muted" style="margin-top:-4px">Estimate annual savings from competitive e-bidding and shifting lots to direct settlement. Every figure is an editable assumption, not a guarantee.</p>
+   <div class="chips no-print" id="scen"></div>
+   <div class="form-grid" id="calcInputs"></div>
+   <div class="grid4" id="calcOut"></div>
+   <div class="grid2" style="margin-top:16px">
+    <div class="chart-wrap"><div class="chart-title">Cumulative net benefit (3 years)</div><svg id="roiChart" viewBox="0 0 520 220" style="width:100%;height:auto" role="img" aria-label="ROI chart"></svg></div>
+    <div class="fcard"><div class="ftag">How it is calculated</div><h4>Transparent formula</h4><p id="formulaTxt"></p><p class="muted" style="font-size:13px">Captures negotiated rate reductions plus avoided conversion and handling leakage.</p><p class="muted" style="font-size:13px">Index rises with deeper bid discounts and more lots moved to direct settlement.</p></div>
    </div>
   </div>
  </div>
 
- <!-- TAB 2: DOMAIN-SPECIFIC INTERACTIVE CALCULATOR -->
- <div class="panel" id="p1">
+ <!-- AUDIT -->
+ <div class="panel" id="p-audit" role="tabpanel">
   <div class="card">
-   <h3 style="margin-top:0">Total Cost of Ownership (TCO) & Competitive Freight Bidding Simulator</h3>
-   <p style="color:var(--mute);margin-top:-6px">Simulate multi-round transporter e-bidding savings plus direct USD liner FX leakage recovery.</p>
-   <div class="form-grid">
-    <label>Annual Freight & Procurement Spend (<span class="csym">£</span>)<input id="calcA" type="number" value="1750000" oninput="runDomainCalc()"></label>
-    <label>Competitive E-Bidding Rate Cut (%)<input id="calcB" type="number" value="18" oninput="runDomainCalc()"></label>
-    <label>Containers / Lots Shifted Direct<input id="calcC" type="number" value="45" oninput="runDomainCalc()"></label>
-    <label>Net Annual Savings<input id="calcOut1" readonly style="font-weight:800;color:#34d399"></label>
-   </div>
-   <div class="fgrid" style="margin-top:16px">
-    <div class="fcard"><div class="ftag">Projected Annual Savings / Value</div><h4 id="calcCard1" style="font-size:24px;color:var(--gold)">£0</h4><p>Combines destination-wise competitive bidding rate cuts with direct liner FX & detention avoidance.</p></div>
-    <div class="fcard"><div class="ftag">Operational Efficiency &amp; Risk Score</div><h4 id="calcCard2" style="font-size:24px;color:var(--acc)">0%</h4><p>Benchmark derived from VB's 18% transport cost reduction and 6-year zero-detention port track record.</p></div>
-   </div>
-  </div>
-  <div class="card">
-   <h3 style="margin-top:0">Core Functional Architecture &amp; Recruiter Highlights</h3>
-   <div class="fgrid"><div class="fcard"><div class="ftag">Module 01</div><h4>Competitive Freight & Vendor Bidding</h4><p>Destination-wise transporter and supplier tendering workflow with dynamic rate revisions, 24-hour placement SLAs and backup escalation.</p></div><div class="fcard"><div class="ftag">Module 02</div><h4>Total Cost of Ownership (TCO) & FX Shield</h4><p>Evaluates unit rate, customs duty, demurrage exposure, and direct USD liner settlement to eliminate hidden conversion losses.</p></div><div class="fcard"><div class="ftag">Module 03</div><h4>Quality-Adjusted Commodity Control</h4><p>Standardises lab-verified specifications (e.g., ARB/ADB calorific values) to prevent billing discrepancies and material waste.</p></div><div class="fcard"><div class="ftag">Module 04</div><h4>Contract SLA & Bank Guarantee Register</h4><p>Tracks C&F agent variable-cost agreements, renewal alerts, and compliance scorecards across regional depots.</p></div></div>
-  </div>
- </div>
-
- <!-- TAB 3: INTERACTIVE GOVERNANCE AUDIT CHECKLIST -->
- <div class="panel" id="p2">
-  <div class="card">
-   <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
-    <h3 style="margin:0">Interactive Governance &amp; Audit Readiness Scorecard</h3>
-    <span class="badge" id="auditBadge" style="margin:0">Readiness Score: 0%</span>
-   </div>
-   <p style="color:var(--mute)">Tick each verified control gate below to compute live audit compliance readiness before exporting or printing your executive report.</p>
+   <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px"><h3 style="margin:0">Governance &amp; audit readiness scorecard</h3><span class="badge" id="auditBadge" style="margin:0"></span></div>
+   <p class="muted">Tick each verified control and add evidence (document name, date, owner). Progress is saved in this browser.</p>
    <div class="pbar"><div class="pfill" id="auditFill"></div></div>
-   <label class="chk-row"><input type="checkbox" class="gov-chk" onchange="updateAuditScore()"> <span><strong>Technical & Lab Spec Lock</strong> — Quality/calorific acceptance thresholds (ARB/ADB) signed off prior to RFQ float.</span></label><label class="chk-row"><input type="checkbox" class="gov-chk" onchange="updateAuditScore()"> <span><strong>Multi-Vendor Competitive E-Bidding</strong> — Minimum 3 pre-qualified transporters/suppliers invited with 24-hr placement SLA.</span></label><label class="chk-row"><input type="checkbox" class="gov-chk" onchange="updateAuditScore()"> <span><strong>Direct USD Liner & FX Cover Check</strong> — Ocean freight settled directly with shipping lines in USD to eliminate currency conversion leakage.</span></label><label class="chk-row"><input type="checkbox" class="gov-chk" onchange="updateAuditScore()"> <span><strong>Variable C&F / Depot SLA Clause</strong> — Fixed depot overheads converted to volume-linked variable SLA agreements with backup escalation.</span></label>
+   <div id="auditList"></div>
+   <div class="no-print" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="btn btn-gold" onclick="window.print()">Print audit report</button><button class="btn btn-out" onclick="exportAudit()">Export audit JSON</button><button class="btn btn-out" onclick="resetAudit()">Reset checklist</button></div>
+   <h4 style="margin-top:18px">Open gaps</h4><ul class="list-clean" id="gapList"></ul>
   </div>
  </div>
 
- <!-- TAB 4: EDUCATIONAL VIDEO, PDF & PPTX KNOWLEDGE HUB -->
- <div class="panel" id="p3">
-  <div class="card">
-   <h3 style="margin-top:0">Curated Educational Video Library (Industry Frameworks &amp; Practitioner Training)</h3>
-   <p style="color:var(--mute);margin-top:-6px">Direct links to authoritative YouTube masterclasses and industry walkthroughs aligned with this domain, plus your own executive portfolio channel.</p>
-   <div class="fgrid"><div class="vcard">
-          <div class="vtag">CIPS / Procurement Training · Video Guide</div>
-          <h4>Strategic Procurement & Category Management Masterclass</h4>
-          <p>Covers Kraljic Matrix positioning, RFQ tendering discipline, and Total Cost of Ownership (TCO) negotiation.</p>
-          <a class="btn btn-acc" href="https://www.youtube.com/results?search_query=CIPS+strategic+procurement+total+cost+of+ownership+masterclass" target="_blank" rel="noopener">▶ Watch Educational Video ↗</a>
-        </div><div class="vcard">
-          <div class="vtag">Global Supply Chain Academy · Video Guide</div>
-          <h4>Incoterms 2020, Freight Forwarding & Demurrage Control</h4>
-          <p>Practical walkthrough of FOB/CIF responsibilities, liner detention avoidance, and customs clearance SLAs.</p>
-          <a class="btn btn-acc" href="https://www.youtube.com/results?search_query=Incoterms+2020+freight+demurrage+detention+explained" target="_blank" rel="noopener">▶ Watch Educational Video ↗</a>
-        </div><div class="vcard">
-          <div class="vtag">VB Official YouTube · Channel</div>
-          <h4>Venkateswara Rao Banday — Portfolio & Supply Chain Insights</h4>
-          <p>Explore VB's operational case studies, Lean Six Sigma frameworks, and live GitHub digital tools.</p>
-          <a class="btn btn-acc" href="https://www.youtube.com/@venkateswararaobanday" target="_blank" rel="noopener">▶ Watch Educational Video ↗</a>
-        </div></div>
+ <!-- RISK -->
+ <div class="panel" id="p-risk" role="tabpanel">
+  <div class="grid2">
+   <div class="card"><h3>5×5 risk heat map</h3><p class="muted" style="margin-top:-4px">Score = likelihood × impact. Green 1-5, amber 6-12, red 15-25.</p><div class="heat" id="heat"></div></div>
+   <div class="card"><h3>Add risk</h3>
+    <form id="riskForm" class="no-print">
+     <label>Risk description<input name="t" required placeholder="What could go wrong?"></label>
+     <div class="grid2" style="margin-top:8px"><label>Likelihood (1-5)<select name="l"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></label><label>Impact (1-5)<select name="i"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></label></div>
+     <label style="margin-top:8px">Owner<input name="o" placeholder="Named owner"></label>
+     <button class="btn btn-gold" style="margin-top:12px" type="submit">+ Add risk</button>
+    </form>
+   </div>
   </div>
-  <div class="card">
-   <h3 style="margin-top:0">Bundled &amp; Reference PDF Playbooks, PPTX Decks &amp; Standards</h3>
-   <div class="fgrid"><div class="fcard">
-          <div class="ftag">Bundled PPTX Deck</div>
-          <h4>ProcureGuard Pro — Boardroom Executive Presentation (.PPTX)</h4>
-          <p>4-slide executive presentation covering architecture, 4-step SOP, and £1.7M+ spend governance benchmarks.</p>
-          <div style="margin-top:12px"><a class="btn btn-out" href="docs/procureguard-pro-executive-deck.pptx" target="_blank" rel="noopener">Download PPTX ↗</a></div>
-        </div><div class="fcard">
-          <div class="ftag">Bundled PDF Playbook</div>
-          <h4>ProcureGuard Pro — Standard Operating Procedure & Audit Guide (.PDF)</h4>
-          <p>Printable governance playbook with TCO scoring matrix, SOP steps, and training links.</p>
-          <div style="margin-top:12px"><a class="btn btn-out" href="docs/procureguard-pro-playbook-sop.pdf" target="_blank" rel="noopener">Open PDF ↗</a></div>
-        </div><div class="fcard">
-          <div class="ftag">UK Reference Standard</div>
-          <h4>UK Government Procurement Policy & Sourcing Playbook (GOV.UK)</h4>
-          <p>Official UK public/commercial sourcing guidance on supplier selection, KPIs, and social value.</p>
-          <div style="margin-top:12px"><a class="btn btn-out" href="https://www.gov.uk/government/publications/the-sourcing-and-consultancy-playbooks" target="_blank" rel="noopener">View GOV.UK Guide ↗</a></div>
-        </div><div class="fcard">
-          <div class="ftag">Global SOP Hub</div>
-          <h4>VB Global SOP Hub — End-to-End Procurement & EXIM SOPs</h4>
-          <p>Companion interactive SOP library built by Venkateswara Rao Banday on GitHub Pages.</p>
-          <div style="margin-top:12px"><a class="btn btn-out" href="https://venkatbanday.github.io/global-sop-hub/" target="_blank" rel="noopener">Open Global SOP Hub ↗</a></div>
-        </div></div>
+  <div class="card"><h3>Risk register</h3><div class="table-wrap"><table><thead><tr><th>#</th><th>Risk</th><th>L</th><th>I</th><th>Score</th><th>Rating</th><th>Owner</th><th class="no-print">Action</th></tr></thead><tbody id="riskBody"></tbody></table></div></div>
+ </div>
+
+ <!-- SOP -->
+ <div class="panel" id="p-sop" role="tabpanel">
+  <div class="card"><h3>4-step governance SOP</h3><p class="muted" style="margin-top:-4px">Click a step to mark it complete. Progress is saved.</p><div class="steps" id="steps"></div><div class="pbar"><div class="pfill" id="sopFill"></div></div></div>
+  <div class="card"><h3>RACI matrix</h3><div class="table-wrap"><table id="raci"></table></div><p class="disclaimer">R = Responsible, A = Accountable, C = Consulted, I = Informed. Adapt roles to your organisation.</p></div>
+  <div class="card"><h3>90-day rollout roadmap</h3><div class="pbar"><div class="pfill" id="roadFill"></div></div><div class="road" id="road"></div></div>
+ </div>
+
+ <!-- LEARN -->
+ <div class="panel" id="p-learn" role="tabpanel">
+  <div class="card" id="demoCard" hidden><h3>Product walkthrough video</h3><div style="aspect-ratio:16/9"><iframe id="demoFrame" style="width:100%;height:100%;border:0;border-radius:12px" title="Walkthrough video" loading="lazy" allowfullscreen></iframe></div></div>
+  <div class="card"><h3>Suggested learning path</h3><ol class="path" id="path"></ol></div>
+  <div class="card"><h3>Video library</h3><p class="muted" style="margin-top:-4px">Each card opens a curated YouTube search so you always see current, relevant tutorials.</p><div class="grid3" id="videos"></div></div>
+  <div class="card"><h3>Playbooks, decks &amp; official standards</h3><div class="chips no-print" id="refChips"></div><div class="grid3" id="refs"></div></div>
+  <div class="card"><h3>Knowledge check</h3><div id="quiz"></div><div id="quizScore" class="badge" style="display:none"></div> <button class="btn btn-out btn-sm no-print" onclick="buildQuiz()">Restart quiz</button></div>
+  <div class="grid2">
+   <div class="card"><h3>Glossary</h3><input id="glq" type="search" placeholder="Search terms…" aria-label="Search glossary" class="no-print"><dl class="gl" id="gl" style="margin-top:12px"></dl></div>
+   <div class="card"><h3>FAQ</h3><div id="faq"></div></div>
   </div>
  </div>
 </main>
@@ -246,132 +306,159 @@ tr:hover td{background:rgba(255,255,255,.03)}
 <footer class="footer">
  <div class="wrap">
   <strong>Venkateswara Rao Banday (VB)</strong> · Senior IT Programme &amp; PMO Director | Operations, Supply Chain &amp; Commercial Leader · London, UK<br>
-  Full UK Right to Work (No Sponsorship Required) · Email: <a href="mailto:venkatesh.banday@gmail.com" style="color:var(--gold)">venkatesh.banday@gmail.com</a> · UK: +44 7391 522993 · GitHub: <a href="https://github.com/venkatbanday/procureguard-pro" style="color:var(--cyan)">github.com/venkatbanday/procureguard-pro</a>
+  Full UK Right to Work (No Sponsorship Required) · Email: <a href="mailto:venkatesh.banday@gmail.com" style="color:var(--gold)">venkatesh.banday@gmail.com</a> · UK: +44 7391 522993 · GitHub: <a href="https://github.com/venkatbanday/procureguard-pro">github.com/venkatbanday/procureguard-pro</a> · <a href="https://venkatbanday.github.io/venkateswararao-banday-portfolio/">Portfolio</a><br>
+  <span class="disclaimer">Educational and demonstration tool. Sample figures are illustrative; benchmarks reflect the author's professional experience. Not legal, financial, insurance or HR advice. Data stays in your browser.</span>
  </div>
 </footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-const STORAGE_KEY = "vb_procureguard-pro_v2_records";
-const INITIAL_DATA = [["RFQ-2026-01", "TransLogix UK \u2014 Dedicated Trunking Fleet", 420000, "Approved / Compliant"], ["RFQ-2026-02", "DirectPort Liners \u2014 USD Ocean Freight Direct", 685000, "Approved / Compliant"], ["RFQ-2026-03", "Apex Packaging \u2014 Corrugated FMCG Cartons", 295000, "Approved / Compliant"], ["RFQ-2026-04", "EnergySource Direct \u2014 Industrial Boiler Fuel", 340000, "In Review / Action"]];
-let curr = "GBP";
-const FX = 105;
+const APP = {"slug": "procureguard-pro", "name": "ProcureGuard Pro", "accent": "34d399", "kpis": [["-18%", "Freight spend reduction"], ["-33%", "CHA clearance rate cut"], ["-12%", "Energy/fuel unit cost"], ["£1.7M+", "Annual spend governed"]], "seeds": [["RFQ-2026-01", "TransLogix UK — Dedicated Trunking Fleet", 420000, "Approved / Compliant", "Category Manager", "2027-02-28", "High"], ["RFQ-2026-02", "DirectPort Liners — USD Ocean Freight Direct", 685000, "Approved / Compliant", "Logistics Manager", "2027-03-31", "High"], ["RFQ-2026-03", "Apex Packaging — Corrugated FMCG Cartons", 295000, "Approved / Compliant", "Buyer", "2027-02-15", "Medium"], ["RFQ-2026-04", "EnergySource Direct — Industrial Boiler Fuel", 340000, "In Review / Action", "Energy Buyer", "2027-01-22", "High"], ["RFQ-2026-05", "CHA & Customs Clearance — Port Tariff Re-bid", 120000, "Approved / Compliant", "EXIM Manager", "2027-02-05", "Medium"], ["RFQ-2026-06", "Bank Guarantee & Contract SLA Renewals", 65000, "At Risk / Escalated", "Contracts Lead", "2027-01-14", "High"]], "calc": {"title": "Total Cost of Ownership (TCO) & Competitive Freight Bidding Simulator", "intro": "Estimate annual savings from competitive e-bidding and shifting lots to direct settlement.", "a": ["Annual Freight & Procurement Spend", 1750000, "money"], "b": ["Competitive E-Bidding Rate Cut (%)", 18, "pct"], "c": ["Containers / Lots Shifted Direct", 45, "num"], "unit": ["Avoided FX & Handling Leakage per Direct Lot (£)", 1200], "impl": 60000, "note1": "Captures negotiated rate reductions plus avoided conversion and handling leakage.", "note2": "Index rises with deeper bid discounts and more lots moved to direct settlement."}, "modules": [["Competitive Freight & Vendor Bidding", "Destination-wise transporter and supplier tendering with dynamic rate revisions, 24-hour placement SLAs and backup escalation."], ["Total Cost of Ownership (TCO) & FX Shield", "Evaluates unit rate, customs duty, demurrage exposure and direct USD liner settlement to remove hidden conversion losses."], ["Quality-Adjusted Commodity Control", "Standardises lab-verified specifications (e.g. ARB/ADB calorific values) to prevent billing discrepancies and waste."], ["Contract SLA & Bank Guarantee Register", "Tracks C&F agent variable-cost agreements, renewal alerts and compliance scorecards across regional depots."], ["Supplier Scorecard & Risk Rating", "OTIF, quality, price and financial-health scoring to rank and develop suppliers."], ["Spend Analytics & Savings Tracker", "Baseline vs awarded price, category spend and finance-validated savings in one view."]], "audit": [["Technical & Lab Spec Lock", "Quality/calorific acceptance thresholds (ARB/ADB) signed off before RFQ is issued."], ["Multi-Vendor Competitive E-Bidding", "Minimum three pre-qualified suppliers invited with a 24-hour placement SLA."], ["Direct USD Liner & FX Cover Check", "Ocean freight settled directly with shipping lines in USD to remove conversion leakage."], ["Variable C&F / Depot SLA Clause", "Fixed depot overheads converted to volume-linked SLA agreements with backup escalation."], ["Supplier Onboarding & Due-Diligence File", "Company checks, insurance, references and financial health on file."], ["Contract & Bank Guarantee Expiry Alerts", "Renewals tracked at least 60 days before expiry."], ["Demurrage & Detention Exposure Review", "Open containers reviewed weekly against free-time limits."], ["Savings Validated by Finance", "Reported savings agreed against baseline by Finance before publication."]], "sop": [["RFQ & Spec Baseline", "Define technical/quality acceptance criteria and baseline historical spend."], ["Competitive E-Bidding", "Invite pre-qualified vendors/transporters into structured multi-round rate discovery."], ["TCO & Risk Scoring", "Score bids on landed cost, SLA placement guarantees and financial security."], ["Award & SLA Audit", "Lock contract rates, monitor monthly KPIs and trigger automated backup escalation."]], "risks": [["Single-source dependency on a critical supplier", 3, 5, "Category Manager"], ["USD/GBP movement on ocean freight", 4, 3, "Finance Lead"], ["Demurrage accrual from port congestion", 3, 4, "Logistics Manager"], ["Commodity lot fails agreed specification", 3, 4, "Quality Manager"], ["Supplier insolvency mid-contract", 2, 5, "Procurement Director"]], "roadmap": [["Days 1-30 · Foundation", ["Baseline spend by category and supplier", "Lock technical specifications for top categories", "Pre-qualify at least three suppliers per lane"]], ["Days 31-60 · Pilot", ["Run e-bidding on two freight lanes", "Score bids on TCO, not unit price", "Start supplier scorecards"]], ["Days 61-90 · Scale", ["Roll competitive bidding to all major categories", "Set up contract and guarantee expiry alerts", "Have Finance validate first savings report"]]], "videos": [{"tag": "Strategy", "title": "Strategic Procurement & Total Cost of Ownership", "desc": "Category strategy, RFQ discipline and TCO negotiation.", "url": "https://www.youtube.com/results?search_query=CIPS+strategic+procurement+total+cost+of+ownership+masterclass"}, {"tag": "Logistics", "title": "Incoterms 2020, Freight & Demurrage Control", "desc": "Who pays what, and how to avoid detention.", "url": "https://www.youtube.com/results?search_query=Incoterms+2020+freight+demurrage+detention+explained"}, {"tag": "Category Mgmt", "title": "Kraljic Matrix & Category Management", "desc": "Segment spend by supply risk and profit impact.", "url": "https://www.youtube.com/results?search_query=Kraljic+matrix+category+management+explained"}, {"tag": "Sourcing", "title": "RFI vs RFQ vs RFP: When to Use Each", "desc": "Pick the right tender document for each purchase.", "url": "https://www.youtube.com/results?search_query=RFI+RFQ+RFP+difference+procurement+explained"}, {"tag": "Performance", "title": "Supplier Scorecards & OTIF", "desc": "Measure and improve supplier performance.", "url": "https://www.youtube.com/results?search_query=supplier+scorecard+OTIF+supplier+performance+management"}, {"tag": "Author Channel", "title": "Venkateswara Rao Banday — Portfolio & Supply Chain Insights", "desc": "Case studies, Lean Six Sigma and live GitHub tools.", "url": "https://www.youtube.com/@venkateswararaobanday"}], "refs": [{"kind": "PPTX", "tag": "Bundled", "title": "Boardroom Executive Deck (.PPTX)", "desc": "11-slide boardroom deck for this suite.", "url": "docs/procureguard-pro-executive-deck.pptx"}, {"kind": "PDF", "tag": "Bundled", "title": "SOP & Audit Guide (.PDF)", "desc": "Printable SOP, RACI, audit checklist and glossary.", "url": "docs/procureguard-pro-playbook-sop.pdf"}, {"kind": "Standard", "tag": "GOV.UK", "title": "Sourcing and Consultancy Playbooks", "desc": "UK Government sourcing guidance.", "url": "https://www.gov.uk/government/publications/the-sourcing-and-consultancy-playbooks"}, {"kind": "Standard", "tag": "ICC", "title": "Incoterms® rules", "desc": "Official ICC overview of Incoterms.", "url": "https://iccwbo.org/business-solutions/incoterms-rules/"}, {"kind": "Standard", "tag": "ISO", "title": "ISO 20400 Sustainable procurement", "desc": "Official standard overview.", "url": "https://www.iso.org/standard/63026.html"}, {"kind": "Standard", "tag": "CIPS", "title": "Chartered Institute of Procurement & Supply", "desc": "Professional procurement standards and learning.", "url": "https://www.cips.org/"}, {"kind": "Standard", "tag": "ASQ", "title": "Six Sigma resources", "desc": "Lean Six Sigma learning from ASQ.", "url": "https://asq.org/quality-resources/six-sigma"}, {"kind": "Tool", "tag": "Companion App", "title": "VB Global SOP Hub", "desc": "End-to-end procurement and EXIM SOPs by the same author.", "url": "https://venkatbanday.github.io/global-sop-hub/"}], "glossary": [["RFQ / RFP / RFI", "Request for Quotation (price on a defined spec), Proposal (solution and price), Information (market discovery)."], ["TCO", "Total Cost of Ownership: purchase price plus all costs to acquire, use and dispose."], ["Incoterms", "ICC rules that define who handles cost, risk and delivery in international trade."], ["Demurrage", "Charge for keeping a container in the terminal beyond the free time."], ["Detention", "Charge for keeping a container outside the terminal beyond the free time."], ["CHA", "Customs House Agent: clears goods through customs on the importer's behalf."], ["C&F agent", "Carrying and forwarding agent managing depot handling and distribution."], ["Landed cost", "Total cost of a product delivered to your site, including freight, duty and fees."], ["OTIF", "On Time In Full: share of deliveries arriving on schedule and complete."], ["ARB / ADB", "As-received basis and air-dried basis: ways of reporting fuel quality such as calorific value."]], "faq": [["Does this replace my e-procurement system?", "No. It is a governance, simulation and learning layer you can use alongside any e-sourcing or ERP platform."], ["How are annual savings calculated?", "Savings = spend × e-bidding rate cut % + (direct lots × avoided leakage per lot). All inputs are editable."]], "quiz": [["Total Cost of Ownership (TCO) includes…", ["Only the purchase price", "Purchase price plus costs to acquire, use and dispose", "Only freight", "Only tax"], 1, "TCO looks beyond price to the whole lifecycle cost."], ["Demurrage is a charge for…", ["Early delivery", "Keeping a container in the terminal beyond free time", "Insurance", "Customs duty"], 1, "It accrues when containers stay at the terminal longer than allowed."], ["An RFQ is primarily used to…", ["Request a price for a clearly defined specification", "Discover the market in general", "Hire staff", "Audit a supplier"], 0, "RFQs compare prices on the same defined requirement."], ["Under FOB (Incoterms 2020), the seller delivers when goods are…", ["At the buyer's warehouse", "On board the vessel at the named port of shipment", "Unloaded at destination", "Cleared by import customs"], 1, "FOB transfers cost and risk once goods are loaded on board at the port of shipment."], ["The Kraljic matrix segments purchases by…", ["Colour and size", "Supply risk and profit impact", "Supplier age", "Payment terms"], 1, "It guides different strategies for leverage, strategic, bottleneck and routine items."]]};
+const DEMO_VIDEO_ID = ""; // Paste a YouTube video ID here to embed your own walkthrough in the Learning Hub.
+const KEY = "vb_" + APP.slug + "_v3_";
+const FX = 105, TODAY = new Date().toISOString().slice(0,10);
+const STATUS = ["Approved / Compliant","In Review / Action","At Risk / Escalated"];
+let curr = "GBP", scen = 1;
+const $ = id => document.getElementById(id);
+const esc = s => String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ld = (k,d) => { try { const v = localStorage.getItem(KEY+k); return v ? JSON.parse(v) : JSON.parse(JSON.stringify(d)); } catch(e){ return JSON.parse(JSON.stringify(d)); } };
+const sv = (k,v) => { try { localStorage.setItem(KEY+k, JSON.stringify(v)); } catch(e){} };
+const fmt = v => { const n = parseFloat(v); if (isNaN(n)) return v; return curr==="GBP" ? "£"+n.toLocaleString("en-GB",{maximumFractionDigits:0}) : "₹"+Math.round(n*FX).toLocaleString("en-IN"); };
+function toast(m){ const t=$("toast"); t.textContent=m; t.classList.add("show"); clearTimeout(toast.h); toast.h=setTimeout(()=>t.classList.remove("show"),2200); }
+const stCls = s => s.startsWith("Approved") ? "pill-ok" : s.startsWith("In Review") ? "pill-warn" : "pill-bad";
 
-function getRecords() {
-  try {
-    const s = localStorage.getItem(STORAGE_KEY);
-    return s ? JSON.parse(s) : INITIAL_DATA.slice();
-  } catch(e) { return INITIAL_DATA.slice(); }
-}
-function saveRecords(arr) {
-  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(arr)); } catch(e) {}
-}
-function fmtVal(v) {
-  const num = parseFloat(v);
-  if (isNaN(num)) return v;
-  if (curr === "GBP") return "£" + num.toLocaleString("en-GB", {maximumFractionDigits:2});
-  return "₹" + Math.round(num * FX).toLocaleString("en-IN");
-}
-function delRecord(idx) {
-  const rows = getRecords();
-  rows.splice(idx, 1);
-  saveRecords(rows);
-  render();
-}
-function render() {
-  const q = (document.getElementById("searchBox").value || "").toLowerCase();
-  const all = getRecords();
-  const filtered = all.map((r, i) => ({r, i})).filter(x => x.r.join(" ").toLowerCase().includes(q));
-  const tb = document.getElementById("tbody");
-  tb.innerHTML = filtered.map(({r, i}) => {
-    const badgeCls = String(r[3]).includes("Approved") ? "pill-ok" : "pill-warn";
-    return `<tr><td><strong>${r[0]}</strong></td><td>${r[1]}</td><td>${fmtVal(r[2])}</td><td><span class="pill ${badgeCls}">${r[3]}</span></td><td><button class="del-btn no-print" type="button" onclick="delRecord(${i})">Remove</button></td></tr>`;
-  }).join("");
+/* ---------- Tabs ---------- */
+const TABS = [["dash","Dashboard"],["reg","Register"],["calc","ROI Modeller"],["audit","Governance Audit"],["risk","Risk Heat Map"],["sop","SOP & Roadmap"],["learn","Learning Hub"]];
+function buildTabs(){ $("tabs").innerHTML = TABS.map((t,i)=>`<button class="tab" role="tab" id="t-${t[0]}" aria-selected="false" onclick="go('${t[0]}')">${i+1}. ${t[1]}</button>`).join(""); }
+function go(id){ if(!TABS.some(t=>t[0]===id)) id="dash";
+  TABS.forEach(t=>{ $("p-"+t[0]).classList.toggle("active",t[0]===id); $("t-"+t[0]).setAttribute("aria-selected",t[0]===id); });
+  if (location.hash !== "#"+id) history.replaceState(null,"","#"+id);
+  if (id==="dash") renderDash(); }
+window.addEventListener("hashchange",()=>go(location.hash.slice(1)));
 
-  const totalGBP = filtered.reduce((acc, x) => acc + (parseFloat(x.r[2]) || 0), 0);
-  document.getElementById("totalBanner").textContent = "Filtered Portfolio Total: " + fmtVal(totalGBP);
-  renderChart(filtered.map(x => x.r));
-  runDomainCalc();
+/* ---------- Register ---------- */
+const recs = () => ld("rec", APP.seeds);
+function render(){
+  const all = recs(), q = $("q").value.toLowerCase(), fs = $("fStatus").value, fp = $("fPri").value, sb = $("sortBy").value;
+  let rows = all.map((r,i)=>({r,i})).filter(x => (!q || x.r.join(" ").toLowerCase().includes(q)) && (!fs || x.r[3]===fs) && (!fp || x.r[6]===fp));
+  if (sb==="val-d") rows.sort((a,b)=>b.r[2]-a.r[2]); else if (sb==="val-a") rows.sort((a,b)=>a.r[2]-b.r[2]);
+  else if (sb==="due") rows.sort((a,b)=>String(a.r[5]||"9").localeCompare(String(b.r[5]||"9"))); else if (sb==="id") rows.sort((a,b)=>String(a.r[0]).localeCompare(String(b.r[0])));
+  $("tbody").innerHTML = rows.length ? rows.map(({r,i})=>{ const od = r[5] && r[5]<TODAY && !String(r[3]).startsWith("Approved");
+    return `<tr><td><strong>${esc(r[0])}</strong></td><td>${esc(r[1])}</td><td>${fmt(r[2])}</td><td><button class="pill ${stCls(r[3])}" onclick="cycle(${i})" title="Click to change status">${esc(r[3])}</button></td><td>${esc(r[4]||"—")}</td><td class="${od?"overdue":""}">${esc(r[5]||"—")}${od?" ⚠":""}</td><td class="pri-${esc(r[6])}">${esc(r[6]||"—")}</td><td class="no-print"><button class="edit-btn" onclick="editRec(${i})">Edit</button><button class="del-btn" onclick="delRec(${i})">Remove</button></td></tr>`; }).join("")
+    : `<tr><td colspan="8" class="muted">No records match. Clear the filters or add a record.</td></tr>`;
+  $("totalBanner").textContent = `Showing ${rows.length} of ${all.length} · Filtered total: ${fmt(rows.reduce((a,x)=>a+(parseFloat(x.r[2])||0),0))}`;
+  renderDash(); calc();
+}
+function cycle(i){ const a=recs(); a[i][3]=STATUS[(STATUS.indexOf(a[i][3])+1)%STATUS.length]; sv("rec",a); render(); }
+function delRec(i){ if(!confirm("Remove this record?")) return; const a=recs(); a.splice(i,1); sv("rec",a); render(); toast("Record removed"); }
+function editRec(i){ const r=recs()[i], f=$("recForm"); f.rid.value=r[0]; f.rname.value=r[1]; f.val.value=r[2]; f.status.value=r[3]; f.owner.value=r[4]||""; f.due.value=r[5]||""; f.pri.value=r[6]||"Medium"; $("editIdx").value=i; $("saveBtn").textContent="Save changes"; $("cancelEdit").hidden=false; go("reg"); f.rid.focus(); }
+function clearForm(){ $("recForm").reset(); $("editIdx").value=-1; $("saveBtn").textContent="+ Add record"; $("cancelEdit").hidden=true; }
+function resetDemo(){ if(!confirm("Reset the register to sample data?")) return; sv("rec",APP.seeds); render(); toast("Sample data restored"); }
+function csvParse(t){ const rows=[]; let r=[],c="",q=false; for(let i=0;i<t.length;i++){ const ch=t[i];
+  if(q){ if(ch=='"'&&t[i+1]=='"'){c+='"';i++;} else if(ch=='"') q=false; else c+=ch; }
+  else if(ch=='"') q=true; else if(ch==","){r.push(c);c="";} else if(ch=="\n"||ch=="\r"){ if(ch=="\r"&&t[i+1]=="\n") i++; r.push(c); c=""; if(r.some(x=>x.trim())) rows.push(r); r=[]; } else c+=ch; }
+  r.push(c); if(r.some(x=>x.trim())) rows.push(r); return rows; }
+function exportCSV(){ const rows=recs(); const csv=["ID,Name,Value_GBP,Status,Owner,Due,Priority",...rows.map(r=>r.map(x=>`"${String(x==null?"":x).replace(/"/g,'""')}"`).join(","))].join("\n"); dl(csv,APP.slug+"-records.csv","text/csv"); }
+function exportJSON(){ dl(JSON.stringify({app:APP.name,exported:TODAY,records:recs(),risks:ld("risk",APP.riskSeed),audit:ld("audit",{}),roadmap:ld("road",{}),sop:ld("sop",[])},null,2),APP.slug+"-export.json","application/json"); }
+function dl(txt,name,type){ const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([txt],{type})); a.download=name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),500); toast("Downloaded "+name); }
+
+/* ---------- Dashboard ---------- */
+function renderDash(){
+  const a = recs(); const tot=a.reduce((s,r)=>s+(parseFloat(r[2])||0),0), ok=a.filter(r=>r[3].startsWith("Approved")).length, risk=a.filter(r=>r[3].startsWith("At Risk")).length, rev=a.filter(r=>r[3].startsWith("In Review")).length, hi=a.filter(r=>r[6]==="High").length, od=a.filter(r=>r[5]&&r[5]<TODAY&&!r[3].startsWith("Approved")).length;
+  const pct = a.length?Math.round(ok/a.length*100):0;
+  $("insight").innerHTML = `<strong>Executive insight:</strong> ${ok} of ${a.length} records are approved (${pct}%). ${rev} in review, ${risk} at risk${od?`, <span class="overdue">${od} overdue</span>`:""}. Portfolio value ${fmt(tot)}.`;
+  $("liveStats").innerHTML = [["Portfolio value",fmt(tot)],["Records",a.length],["Approved",pct+"%"],["High priority",hi]].map(x=>`<div class="stat"><small>${x[0]}</small><b>${x[1]}</b></div>`).join("");
+  // bar chart
+  const svg=$("barChart"); if(!a.length){ svg.innerHTML='<text x="20" y="100" fill="#94a3b8" font-size="14">No records yet.</text>'; }
+  else { const mx=Math.max(...a.map(r=>parseFloat(r[2])||1)), n=a.length, bw=Math.min(90,Math.floor(720/n)-16);
+    svg.innerHTML = a.map((r,i)=>{ const v=parseFloat(r[2])||0, h=Math.max(8,Math.round(v/mx*150)), x=30+i*(bw+16), y=175-h, col=r[3].startsWith("Approved")?"#"+APP.accent:r[3].startsWith("In Review")?"#f0b949":"#f87171";
+      return `<g><rect x="${x}" y="${y}" width="${bw}" height="${h}" rx="6" fill="${col}"><title>${esc(r[0])}: ${fmt(v)}</title></rect><text x="${x+bw/2}" y="${y-6}" fill="#f8fafc" font-size="11" font-weight="700" text-anchor="middle">${fmt(v)}</text><text x="${x+bw/2}" y="196" fill="#cbd5e1" font-size="10.5" text-anchor="middle">${esc(String(r[0]).slice(0,11))}</text></g>`; }).join(""); }
+  // donut
+  const parts=[["Approved",ok,"#"+APP.accent],["In review",rev,"#f0b949"],["At risk",risk,"#f87171"]], T=Math.max(1,a.length); let off=0; const C=2*Math.PI*70;
+  $("donut").innerHTML = `<circle cx="100" cy="100" r="70" fill="none" stroke="#08172e" stroke-width="26"/>`+parts.map(p=>{ const len=p[1]/T*C, s=`<circle cx="100" cy="100" r="70" fill="none" stroke="${p[2]}" stroke-width="26" stroke-dasharray="${len} ${C-len}" stroke-dashoffset="${-off}" transform="rotate(-90 100 100)"/>`; off+=len; return s; }).join("")+`<text x="100" y="106" text-anchor="middle" fill="#f8fafc" font-size="26" font-weight="800">${pct}%</text>`;
+  $("donutLegend").innerHTML = parts.map(p=>`<div style="display:flex;gap:8px;align-items:center;margin-bottom:6px"><i style="width:12px;height:12px;border-radius:3px;background:${p[2]}"></i>${p[0]}: <strong>${p[1]}</strong></div>`).join("");
+  // audit
+  const au=auditStat(); $("dashFill").style.width=au.pct+"%"; $("dashAudit").textContent=`${au.pct}% (${au.done}/${au.total} controls verified)`;
+  // risks & due
+  $("topRisks").innerHTML = risks().map(r=>({...r,s:r.l*r.i})).sort((x,y)=>y.s-x.s).slice(0,4).map(r=>`<li><span>${esc(r.t)}</span><strong style="color:${r.s>=15?"#f87171":r.s>=6?"#fbbf24":"#34d399"}">${r.s}</strong></li>`).join("");
+  $("dueList").innerHTML = a.filter(r=>r[5]).sort((x,y)=>x[5].localeCompare(y[5])).slice(0,5).map(r=>`<li><span>${esc(r[0])} · ${esc(r[1]).slice(0,38)}</span><span class="${r[5]<TODAY&&!r[3].startsWith("Approved")?"overdue":"muted"}">${esc(r[5])}</span></li>`).join("") || '<li class="muted">No due dates set.</li>';
 }
 
-function renderChart(rows) {
-  const svg = document.getElementById("svgChart");
-  if (!rows.length) { svg.innerHTML = '<text x="20" y="90" fill="#94a3b8" font-size="14">No records match filter.</text>'; return; }
-  const maxV = Math.max(...rows.map(r => parseFloat(r[2]) || 1));
-  const barW = Math.min(110, Math.floor(720 / rows.length) - 18);
-  svg.innerHTML = rows.map((r, idx) => {
-    const val = parseFloat(r[2]) || 0;
-    const h = Math.max(12, Math.round((val / maxV) * 115));
-    const x = 35 + idx * (barW + 22);
-    const y = 140 - h;
-    const col = String(r[3]).includes("Approved") ? "#34d399" : "#f0b949";
-    return `<g>
-      <rect x="${x}" y="${y}" width="${barW}" height="${h}" rx="6" fill="${col}"><title>${r[0]}: ${fmtVal(val)}</title></rect>
-      <text x="${x + barW/2}" y="${y - 6}" fill="#f8fafc" font-size="11" font-weight="700" text-anchor="middle">${fmtVal(val)}</text>
-      <text x="${x + barW/2}" y="162" fill="#cbd5e1" font-size="11" text-anchor="middle">${r[0]}</text>
-    </g>`;
-  }).join("");
+/* ---------- Calculator ---------- */
+function buildCalc(){ const c=APP.calc; const mk=(id,l,v,st)=>`<label>${l}<input id="${id}" type="number" step="${st||1}" value="${v}" oninput="calc()"></label>`;
+  $("calcInputs").innerHTML = mk("cA",c.a[0]+" (<span class='csym'>£</span>)",c.a[1],100)+mk("cB",c.b[0],c.b[1])+mk("cC",c.c[0],c.c[1])+mk("cU",c.unit[0],c.unit[1],50)+mk("cI","One-off implementation cost (<span class='csym'>£</span>)",c.impl,500)+mk("cR","Year-1 realisation (%)",60);
+  $("scen").innerHTML = [["Conservative",.7],["Base case",1],["Stretch",1.25]].map(s=>`<button class="chip" aria-pressed="${s[1]===scen}" onclick="setScen(${s[1]})">${s[0]} ×${s[1]}</button>`).join("");
+  $("formulaTxt").innerHTML = `<strong>Annual benefit</strong> = (${esc(APP.calc.a[0])} × ${esc(APP.calc.b[0].replace(/ \(%\)/,""))} %) + (${esc(APP.calc.c[0])} × ${esc(APP.calc.unit[0].replace(/ \(.*\)/,""))}), multiplied by the scenario factor. Year 1 uses your realisation %, years 2-3 run at 100%. ROI = (3-year benefit − implementation cost) ÷ implementation cost.`; }
+function setScen(v){ scen=v; buildCalc(); calc(); }
+function calc(){ if(!$("cA")) return; const n=id=>parseFloat($(id).value)||0, A=n("cA"),B=n("cB"),Cc=n("cC"),U=n("cU"),I=n("cI"),R=n("cR")/100;
+  const ann=(A*B/100+Cc*U)*scen, y1=ann*R, y2=ann, y3=ann, tot=y1+y2+y3, net=tot-I, roi=I?net/I*100:0, pay=ann?Math.max(0,I/(ann/12)):0, idx=Math.min(99,Math.round(62+B*1.1+Cc*0.4));
+  document.querySelectorAll(".csym").forEach(s=>s.textContent=curr==="GBP"?"£":"₹");
+  $("calcOut").innerHTML=[["Annual benefit",fmt(ann)],["3-year benefit",fmt(tot)],["Net after investment",fmt(net)],["ROI (3 yr)",Math.round(roi)+"%"],["Payback",pay.toFixed(1)+" months"],["Governance index",idx+"%"],["Year-1 benefit",fmt(y1)],["Scenario","×"+scen]].map(x=>`<div class="stat"><small>${x[0]}</small><b>${x[1]}</b></div>`).join("");
+  const cum=[y1-I,y1+y2-I,y1+y2+y3-I], mx=Math.max(...cum.map(Math.abs),1); const z=130, sc=95/mx;
+  $("roiChart").innerHTML=`<line x1="20" x2="500" y1="${z}" y2="${z}" stroke="#335580"/>`+cum.map((v,i)=>{ const h=Math.abs(v)*sc, x=50+i*160, y=v>=0?z-h:z; return `<rect x="${x}" y="${y}" width="100" height="${Math.max(2,h)}" rx="6" fill="${v>=0?"#"+APP.accent:"#f87171"}"/><text x="${x+50}" y="${v>=0?y-7:y+h+14}" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700">${fmt(v)}</text><text x="${x+50}" y="205" text-anchor="middle" fill="#cbd5e1" font-size="12">Year ${i+1}</text>`; }).join("");
 }
 
-document.getElementById("recForm").addEventListener("submit", function(e) {
-  e.preventDefault();
-  const fd = new FormData(this);
-  const rows = getRecords();
-  rows.unshift([fd.get("c0"), fd.get("c1"), parseFloat(fd.get("c2")), fd.get("c3")]);
-  saveRecords(rows);
-  this.reset();
-  render();
-});
-function resetDemo() {
-  saveRecords(INITIAL_DATA.slice());
-  render();
+/* ---------- Audit ---------- */
+const auditState = () => ld("audit",{});
+function auditStat(){ const s=auditState(), done=APP.audit.filter((_,i)=>s[i]&&s[i].on).length, total=APP.audit.length; return {done,total,pct:Math.round(done/total*100)}; }
+function buildAudit(){ const s=auditState(); $("auditList").innerHTML=APP.audit.map((a,i)=>`<div class="chk-row"><input type="checkbox" id="ac${i}" ${s[i]&&s[i].on?"checked":""} onchange="setAudit(${i})" aria-label="${esc(a[0])}"><div style="flex:1"><label for="ac${i}" style="text-transform:none;font:400 14px 'Plus Jakarta Sans',system-ui,sans-serif;color:#e2e8f0;cursor:pointer"><strong>${esc(a[0])}</strong> — ${esc(a[1])}</label><input class="ev" id="ae${i}" placeholder="Evidence / document / date / owner" value="${esc(s[i]?s[i].ev||"":"")}" oninput="setAudit(${i})"></div></div>`).join(""); updateAudit(); }
+function setAudit(i){ const s=auditState(); s[i]={on:$("ac"+i).checked,ev:$("ae"+i).value}; sv("audit",s); updateAudit(); }
+function updateAudit(){ const a=auditStat(), s=auditState(); $("auditFill").style.width=a.pct+"%"; const rag=a.pct>=85?"GREEN":a.pct>=50?"AMBER":"RED"; $("auditBadge").textContent=`Readiness ${a.pct}% (${a.done}/${a.total}) · ${rag}`;
+  $("gapList").innerHTML=APP.audit.map((x,i)=>({x,i})).filter(o=>!(s[o.i]&&s[o.i].on)).map(o=>`<li><span>${esc(o.x[0])}</span><span class="muted">open</span></li>`).join("")||'<li><span>All controls verified 🎉</span></li>'; renderDash(); }
+function resetAudit(){ if(!confirm("Clear all audit ticks and evidence?")) return; sv("audit",{}); buildAudit(); }
+function exportAudit(){ const s=auditState(); dl(JSON.stringify(APP.audit.map((a,i)=>({control:a[0],requirement:a[1],verified:!!(s[i]&&s[i].on),evidence:s[i]?s[i].ev||"":""})),null,2),APP.slug+"-audit.json","application/json"); }
+
+/* ---------- Risks ---------- */
+const risks = () => ld("risk",APP.riskSeed);
+function renderRisks(){ const rs=risks(); const rate=s=>s>=15?["High","pill-bad"]:s>=6?["Medium","pill-warn"]:["Low","pill-ok"];
+  let h=""; for(let l=5;l>=1;l--){ h+=`<div class="hax">L${l}</div>`; for(let i=1;i<=5;i++){ const s=l*i, cls=s>=15?"r":s>=6?"y":"g", here=rs.map((r,k)=>({r,k})).filter(o=>o.r.l===l&&o.r.i===i); h+=`<div class="hc ${cls}" title="L${l} × I${i} = ${s}">${here.map(o=>`<span class="rk">R${o.k+1}</span>`).join("")}</div>`; } }
+  h+='<div class="hax"></div>'+[1,2,3,4,5].map(i=>`<div class="hax">I${i}</div>`).join(""); $("heat").innerHTML=h;
+  $("riskBody").innerHTML=rs.map((r,k)=>{ const s=r.l*r.i, rt=rate(s); return `<tr><td>R${k+1}</td><td>${esc(r.t)}</td><td>${r.l}</td><td>${r.i}</td><td><strong>${s}</strong></td><td><span class="pill ${rt[1]}" style="cursor:default">${rt[0]}</span></td><td>${esc(r.o||"—")}</td><td class="no-print"><button class="del-btn" onclick="delRisk(${k})">Remove</button></td></tr>`; }).join("")||'<tr><td colspan="8" class="muted">No risks logged.</td></tr>'; renderDash(); }
+function delRisk(k){ const r=risks(); r.splice(k,1); sv("risk",r); renderRisks(); }
+
+/* ---------- SOP & roadmap ---------- */
+function buildSop(){ const done=ld("sop",[]); $("steps").innerHTML=APP.sop.map((s,i)=>`<button class="step" aria-pressed="${done.includes(i)}" onclick="toggleStep(${i})"><span class="n">${done.includes(i)?"✓":i+1}</span><h4>${esc(s[0])}</h4><p>${esc(s[1])}</p></button>`).join(""); $("sopFill").style.width=Math.round(done.length/APP.sop.length*100)+"%";
+  const roles=["Sponsor","Process owner","Operations","Finance / Compliance","Internal audit"], pat=[["A","R","C","C","I"],["I","A","R","C","I"],["C","A","R","R","C"],["A","R","C","C","R"]];
+  $("raci").innerHTML=`<thead><tr><th>SOP step</th>${roles.map(r=>`<th>${r}</th>`).join("")}</tr></thead><tbody>`+APP.sop.map((s,i)=>`<tr><td><strong>${i+1}. ${esc(s[0])}</strong></td>${pat[i%4].map(x=>`<td>${x}</td>`).join("")}</tr>`).join("")+"</tbody>";
+  const rd=ld("road",{}); let tot=0,dn=0; $("road").innerHTML=APP.roadmap.map((p,pi)=>`<div class="fcard"><div class="ftag">${esc(p[0])}</div>${p[1].map((t,ti)=>{ const k=pi+"-"+ti; tot++; if(rd[k]) dn++; return `<label><input type="checkbox" ${rd[k]?"checked":""} onchange="toggleRoad('${k}',this.checked)"><span>${esc(t)}</span></label>`; }).join("")}</div>`).join(""); $("roadFill").style.width=Math.round(dn/tot*100)+"%"; }
+function toggleStep(i){ let d=ld("sop",[]); d=d.includes(i)?d.filter(x=>x!==i):d.concat(i); sv("sop",d); buildSop(); }
+function toggleRoad(k,v){ const r=ld("road",{}); r[k]=v; sv("road",r); buildSop(); }
+
+/* ---------- Learning hub ---------- */
+let refKind="All";
+function buildLearn(){
+  $("path").innerHTML=[`Read the playbook SOP (PDF) to learn the 4-step workflow.`,`Watch the first two videos in the library for the core concepts.`,`Open the ROI Modeller and test your own assumptions.`,`Work through the governance audit and log evidence.`,`Take the knowledge check, then review the official standards.`].map(t=>`<li>${t}</li>`).join("");
+  $("videos").innerHTML=APP.videos.map(v=>`<div class="fcard vcard"><div class="vthumb"><div class="play">▶</div><span>${esc(v.tag)}</span></div><h4>${esc(v.title)}</h4><p>${esc(v.desc)}</p><a class="btn btn-acc" href="${esc(v.url)}" target="_blank" rel="noopener">Watch on YouTube ↗</a></div>`).join("");
+  const kinds=["All",...new Set(APP.refs.map(r=>r.kind))]; $("refChips").innerHTML=kinds.map(k=>`<button class="chip" aria-pressed="${k===refKind}" onclick="refKind='${k}';buildLearn()">${k}</button>`).join("");
+  $("refs").innerHTML=APP.refs.filter(r=>refKind==="All"||r.kind===refKind).map(r=>{ const ext=/^https?:/.test(r.url); return `<div class="fcard"><div class="ftag">${esc(r.kind)} · ${esc(r.tag)}</div><h4>${esc(r.title)}</h4><p>${esc(r.desc)}</p><a class="btn btn-out" href="${esc(r.url)}" ${ext?'target="_blank" rel="noopener"':(r.kind==="PPTX"?"download":'target="_blank"')}>${r.kind==="PPTX"?"Download":"Open"} ↗</a></div>`; }).join("");
+  if (DEMO_VIDEO_ID) { $("demoCard").hidden=false; $("demoFrame").src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(DEMO_VIDEO_ID); }
+  renderGl(); $("faq").innerHTML=[...APP.faq,["Where is my data stored?","Only in your browser's localStorage. Nothing is uploaded. Clearing site data or using 'Reset' removes it."],["Can I embed my own demo video?","Yes. Set DEMO_VIDEO_ID near the top of the script in index.html to a YouTube video ID."],["Can I move data between devices?","Use Export JSON or CSV on one device and Import CSV on another."]].map(f=>`<details><summary>${esc(f[0])}</summary><p class="muted">${esc(f[1])}</p></details>`).join("");
 }
-document.querySelectorAll(".cbtn").forEach(b => b.addEventListener("click", () => {
-  curr = b.dataset.c;
-  document.querySelectorAll(".cbtn").forEach(x => x.setAttribute("aria-pressed", x === b));
-  document.querySelectorAll(".csym").forEach(s => s.textContent = curr === "GBP" ? "£" : "₹");
-  render();
-}));
-function switchTab(idx, btn) {
-  document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-selected", t === btn));
-  document.querySelectorAll(".panel").forEach((p, i) => p.classList.toggle("active", i === idx));
+function renderGl(){ const q=($("glq").value||"").toLowerCase(); $("gl").innerHTML=APP.glossary.filter(g=>(g[0]+" "+g[1]).toLowerCase().includes(q)).map(g=>`<dt>${esc(g[0])}</dt><dd>${esc(g[1])}</dd>`).join("")||'<dd class="muted">No matching terms.</dd>'; }
+let qa={};
+function buildQuiz(){ qa={}; $("quizScore").style.display="none"; $("quiz").innerHTML=APP.quiz.map((q,qi)=>`<div class="quiz-q"><h4>${qi+1}. ${esc(q[0])}</h4>${q[1].map((o,oi)=>`<button class="opt" onclick="answer(${qi},${oi})" id="o${qi}_${oi}">${esc(o)}</button>`).join("")}<p class="why" id="w${qi}"></p></div>`).join(""); }
+function answer(qi,oi){ if(qa[qi]!==undefined) return; qa[qi]=oi; const q=APP.quiz[qi]; q[1].forEach((_,k)=>{ const b=$("o"+qi+"_"+k); b.disabled=true; if(k===q[2]) b.classList.add("right"); else if(k===oi) b.classList.add("wrong"); }); $("w"+qi).textContent=(oi===q[2]?"Correct. ":"Not quite. ")+q[3];
+  if(Object.keys(qa).length===APP.quiz.length){ const sc=APP.quiz.filter((x,i)=>qa[i]===x[2]).length; $("quizScore").style.display="inline-block"; $("quizScore").textContent=`Score: ${sc}/${APP.quiz.length}`+(sc===APP.quiz.length?" · Excellent!":sc>=3?" · Good work":" · Review the playbook and retry"); } }
+
+/* ---------- Init ---------- */
+function init(){
+  $("kgrid").innerHTML=APP.kpis.map(k=>`<div class="kcard"><strong>${esc(k[0])}</strong><span>${esc(k[1])}</span></div>`).join("");
+  $("modules").innerHTML=APP.modules.map((m,i)=>`<div class="fcard"><div class="ftag">Module ${String(i+1).padStart(2,"0")}</div><h4>${esc(m[0])}</h4><p>${esc(m[1])}</p></div>`).join("");
+  buildTabs();
+  [$("recForm").status,$("fStatus")].forEach((s,k)=>{ s.innerHTML=(k?'<option value="">All</option>':"")+STATUS.map(x=>`<option>${x}</option>`).join(""); });
+  $("recForm").addEventListener("submit",e=>{ e.preventDefault(); const f=e.target, row=[f.rid.value.trim(),f.rname.value.trim(),parseFloat(f.val.value),f.status.value,f.owner.value.trim(),f.due.value,f.pri.value], a=recs(), ix=parseInt($("editIdx").value);
+    if(ix>=0){ a[ix]=row; toast("Record updated"); } else { a.unshift(row); toast("Record added"); } sv("rec",a); clearForm(); render(); });
+  $("cancelEdit").addEventListener("click",clearForm);
+  ["q","fStatus","fPri","sortBy"].forEach(id=>$(id).addEventListener("input",render));
+  $("csvIn").addEventListener("change",e=>{ const f=e.target.files[0]; if(!f) return; const rd=new FileReader(); rd.onload=()=>{ const rows=csvParse(String(rd.result)); if(rows.length&&isNaN(parseFloat(rows[0][2]))) rows.shift(); const add=rows.filter(r=>r[0]&&r[1]).map(r=>[r[0],r[1],parseFloat(r[2])||0,STATUS.includes(r[3])?r[3]:STATUS[1],r[4]||"",r[5]||"",["High","Medium","Low"].includes(r[6])?r[6]:"Medium"]); if(!add.length){ toast("No valid rows found"); return; } sv("rec",add.concat(recs())); render(); toast(add.length+" records imported"); e.target.value=""; }; rd.readAsText(f); });
+  $("riskForm").addEventListener("submit",e=>{ e.preventDefault(); const f=e.target, r=risks(); r.push({t:f.t.value.trim(),l:+f.l.value,i:+f.i.value,o:f.o.value.trim()}); sv("risk",r); f.reset(); renderRisks(); toast("Risk added"); });
+  document.querySelectorAll(".cbtn").forEach(b=>b.addEventListener("click",()=>{ curr=b.dataset.c; document.querySelectorAll(".cbtn").forEach(x=>x.setAttribute("aria-pressed",x===b)); render(); }));
+  $("glq").addEventListener("input",renderGl);
+  buildCalc(); buildAudit(); renderRisks(); buildSop(); buildLearn(); buildQuiz(); render();
+  go(location.hash.slice(1)||"dash");
 }
-function switchTabByIndex(idx) {
-  switchTab(idx, document.getElementById("t" + idx));
-}
-function runDomainCalc() {
-  const a = parseFloat(document.getElementById("calcA").value) || 0;
-  const b = parseFloat(document.getElementById("calcB").value) || 0;
-  const c = parseFloat(document.getElementById("calcC").value) || 0;
-  const valGBP = a * (b / 100) + (c * 1200);
-  const score = Math.min(99, Math.round(62 + (b * 1.1) + (c * 0.4)));
-  document.getElementById("calcOut1").value = fmtVal(valGBP);
-  document.getElementById("calcCard1").textContent = fmtVal(valGBP);
-  document.getElementById("calcCard2").textContent = score + "% Governance Index";
-}
-function updateAuditScore() {
-  const boxes = document.querySelectorAll(".gov-chk");
-  const checked = Array.from(boxes).filter(b => b.checked).length;
-  const pct = Math.round((checked / boxes.length) * 100);
-  document.getElementById("auditFill").style.width = pct + "%";
-  document.getElementById("auditBadge").textContent = "Readiness Score: " + pct + "% (" + checked + "/" + boxes.length + ")";
-}
-function exportCSV() {
-  const rows = getRecords();
-  const csv = ["Reference,Description,Value_GBP,Status", ...rows.map(r => r.map(x => `"${String(x).replace(/"/g,'""')}"`).join(","))].join("\n");
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(new Blob([csv], {type:"text/csv"}));
-  a.download = "procureguard-pro-records.csv";
-  a.click();
-}
-function exportJSON() {
-  const rows = getRecords();
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(new Blob([JSON.stringify(rows, null, 2)], {type:"application/json"}));
-  a.download = "procureguard-pro-records.json";
-  a.click();
-}
-render();
-updateAuditScore();
+APP.riskSeed = APP.risks.map(r=>({t:r[0],l:r[1],i:r[2],o:r[3]}));
+init();
 </script>
 </body>
 </html>
